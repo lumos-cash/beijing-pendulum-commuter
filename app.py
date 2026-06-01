@@ -2,7 +2,7 @@ import streamlit as st
 import pandas as pd
 import os
 
-st.set_page_config(page_title="职住智衡 - 北京钟摆族通勤分析系统", layout="wide", page_icon="🚌")
+st.set_page_config(page_title="通衢——北京职住通勤智能诊断与定制公交优化系统", layout="wide", page_icon="🚌")
 
 # 自动滚动到页面顶部
 st.markdown("""
@@ -32,9 +32,9 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 # 侧边栏
-st.sidebar.title("🚌 职住智衡")
+st.sidebar.title("🚌 通衢")
 st.sidebar.image("static/首页研究框架图.png", use_container_width=True)
-st.sidebar.markdown("**作品编号：2026003432**")
+st.sidebar.markdown("**作品编号：T2646OIPP**")
 
 page = st.sidebar.radio("请选择模块", [
     "🏠 首页",
@@ -71,8 +71,8 @@ data = load_all_data()
 
 # ==================== 首页 ====================
 if page == "🏠 首页":
-    st.title("🚌 职住智衡 —— 基于多源交通大数据的北京“钟摆族”通勤特征分析与定制公交快线规划系统")
-    st.markdown("**2026年第19届中国大学生计算机设计大赛 大数据实践赛**")
+    st.title("🚌 通衢——北京职住通勤智能诊断与定制公交优化系统")
+    st.markdown("**2026年海峡两岸暨港澳地区大学生计算机创新作品赛 计算机作品创新赛道**")
 
     col1, col2 = st.columns([3, 2])
     with col1:
@@ -181,11 +181,11 @@ elif page == "📥 数据下载中心":
 # ==================== 关于本系统 ====================
 elif page == "ℹ️ 关于本系统":
     st.title("ℹ️ 关于本系统")
-    st.info("本系统为2026年第19届中国大学生计算机设计大赛大数据实践赛作品")
+    st.info("本系统为2026年海峡两岸暨港澳地区大学生计算机创新作品赛作品")
 
     # 作品信息
-    st.markdown("**作品名称**：职住智衡——基于多源交通大数据的北京“钟摆族”通勤特征分析与定制公交快线规划系统")
-    st.markdown("**作品编号**：2026003432")
+    st.markdown("**作品名称**：通衢——北京职住通勤智能诊断与定制公交优化系统")
+    st.markdown("**作品编号**：T2646OIPP")
     st.markdown("   系统以北京“钟摆族”通勤特征为研究对象，基于多源交通大数据，构建了从通勤人群画像、区域差异分析、OD矩阵构建、错位诊断到定制公交快线优化的完整闭环分析框架。为北京市交通委员会和公交集团提供可量化的决策依据，也为超大城市职住分离治理提供可复制的分析范式。")
 
-st.caption("© 2026 职住智衡系统 | 北京钟摆族通勤分析与优化决策平台")
+st.caption("© 2026 通衢系统 | 北京钟摆族通勤分析与优化决策平台")
